@@ -39,6 +39,7 @@ def generuj_klucze():
 # 4
 def podpisz_skrot(wiadomosc, n, d):
     skrot = int.from_bytes(hashlib.sha256(wiadomosc).digest(), "big")
+    print(skrot)
     return pow(skrot, d, n)
 
 
